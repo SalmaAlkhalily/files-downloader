@@ -1,0 +1,13 @@
+# Netbeans
+nbproject/private/
+
+build/
+# IntelliJ / JetBrains
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries
+.idea/shelf/
+nullvideo.mp4
+video.mp4
+download-pdf-ebooks.org-02221503Sf2N8.pdf
+out/
